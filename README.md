@@ -16,6 +16,12 @@ The architecture is built upon three interconnected pillars:
 
 The **Phi Chain** serves as the core trust and coordination layer (the Nexus) for this entire architecture. It provides the necessary Distributed Ledger Technology (DLT) to anchor DIDs, coordinate DePIN incentives, and facilitate secure data transactions across the network.
 
+### Runnable reference flow
+
+The repository now includes a dependency-free [reference architecture and validation flow](docs/REFERENCE_ARCHITECTURE.md) connecting DID resolution, deterministic content addressing, and storage receipts. It is explicitly a local simulation, not a production chain, IPFS node, or cryptographic signature implementation. The broader protocol and storage-first design live in [Decentralized-Internet-Protocol](https://github.com/badreddine023/Decentralized-Internet-Protocol).
+
+Run it with `python3 -m unittest discover -s tests -v` and `python3 src/reference_node.py --json`.
+
 ***
 
 ## العربية (Arabic)
